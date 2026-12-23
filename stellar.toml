@@ -1,0 +1,23 @@
+# NBC token metadata for Stellar TOML
+# Host this file at: https://xlmnbc.pages.dev/.well-known/stellar.toml
+VERSION="2.0.0"
+
+NETWORK_PASSPHRASE="Public Global Stellar Network ; September 2015"
+ACCOUNTS=[
+  "GAQMKVB6N4IIO4MNKB7Y42U2VIY3ZP7INV2II26BY6P4NO3HFGD55XLM"
+]
+
+[DOCUMENTATION]
+ORG_NAME="NBC Token"
+ORG_URL="https://xlmnbc.pages.dev/"
+ORG_DESCRIPTION="NBC is a digital asset issued on the Stellar blockchain."
+ORG_LOGO="https://xlmnbc.pages.dev/assets/nbc-logo.png"
+
+[[CURRENCIES]]
+code="NBC"
+issuer="GAQMKVB6N4IIO4MNKB7Y42U2VIY3ZP7INV2II26BY6P4NO3HFGD55XLM"
+name="NBC Token"
+desc="NBC is a digital asset issued on the Stellar network. Stellar is an open blockchain designed for fast, efficient payments and the issuance and transfer of digital assets."
+conditions="Token ownership and transfer are controlled by the holder's Stellar account, subject to Stellar network rules and any issuer-level asset settings. Verify the issuer before transacting."
+image="https://xlmnbc.pages.dev/assets/nbc-logo.png"
+is_asset_anchored=false
